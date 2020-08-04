@@ -9,6 +9,6 @@
   * User role management
   * Docx report genaration
 * Report Creation
-  * Create Docx Template
+  * [Create Docx Template](https://github.com/pwndoc/pwndoc/wiki/Create-Docx-Template)
   * Create Audit
   * Generate Report
