@@ -1,8 +1,9 @@
-It's possible to customize some data to be shared between users:
+# Languages
 
-* Companies
-* Clients
-* Languages (for vulnerabilities and audits)
-* Audit types
-* Vulnerability types
-* Sections (for custom paragraphs)
+# Audit Types
+
+# Vulnerability Types
+
+# Vulnerability Categories
+
+# Sections
