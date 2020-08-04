@@ -18,6 +18,6 @@ Specific clients of companies.
 
 # Templates
 
-Templates are Word documents with special tags that are filled with Audit data when generating the report. See Template section.
+Templates are Word documents with special tags that are filled with Audit data when generating the report. See [Create Docx Template](https://github.com/pwndoc/pwndoc/wiki/Create-Docx-Template) section.
 
 ![Templates](https://raw.githubusercontent.com/pwndoc/pwndoc-images/master/wiki/templates.png)
