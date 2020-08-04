@@ -6,30 +6,47 @@ Docxtemplater requires an object containing data that will be used in the templa
 
 ### name
 Name of the audit
+> Use in template document: `{name}`
 
 ### auditType
 Type of the audit. See [Custom Data](https://github.com/pwndoc/pwndoc/wiki/Custom-Data#audit-types)
+> Use in template document: `{auditType}`
 
 ### location
 Location of the audit
+> Use in template document: `{location}`
 
 ### date
 Redacting date
+> Use in template document: `{date}`
 
 ### date_start
 Start date of the test
+> Use in template document: `{date_start}`
 
 ### date_end
 End date of the test
+> Use in template document: `{date_end}`
 
 ### language
-Language of Audit
+Locale of Audit. [Custom Data](https://github.com/pwndoc/pwndoc/wiki/Custom-Data#languages)
+> Use in template document. Exemple of conditionnal tag:
+>```
+>{#language == 'en'}English{/language == 'en'}
+>```
 
 ### company
 Object containing:
 * **company.name**
 * **company.logo** (max width 400px)
 * **company.logo_small** (height 37px)
+> Use in template document. Exemples with image tag:
+>```
+>{company.name}
+>// Image tags must be the only thing in the paragraph
+>{%company.logo} // OK
+>Image: {%company.logo} // NOT OK
+>```
 
 ### client
 Object containing:
