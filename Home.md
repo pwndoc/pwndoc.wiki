@@ -1,1 +1,1 @@
-Welcome to the pwndoc wiki!
+Documentation can be found at https://pwndoc.github.io/pwndoc
